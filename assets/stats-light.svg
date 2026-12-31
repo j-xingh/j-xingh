@@ -28,12 +28,12 @@
 <line x1="956.7" y1="70" x2="956.7" y2="130" stroke="#D8DDCE"/>
 <text x="40" y="172" class="m" font-size="10" letter-spacing="3" fill="#626858">TOP LANGUAGES</text>
 <rect x="40" y="182" width="1100" height="8" rx="4" fill="#E3E8D6"/>
-<rect x="40.0" y="182" width="486.9" height="8" rx="2" fill="#566D00"/>
-<rect x="528.9" y="182" width="364.7" height="8" rx="2" fill="#6F8B00"/>
-<rect x="895.6" y="182" width="120.2" height="8" rx="2" fill="#91BD00"/>
+<rect x="40.0" y="182" width="364.7" height="8" rx="2" fill="#566D00"/>
+<rect x="406.7" y="182" width="364.7" height="8" rx="2" fill="#6F8B00"/>
+<rect x="773.3" y="182" width="242.4" height="8" rx="2" fill="#91BD00"/>
 <rect x="1017.8" y="182" width="120.2" height="8" rx="2" fill="#A8D900"/>
-<circle cx="44" cy="214" r="4" fill="#566D00"/><text x="54" y="218" class="m" font-size="12" fill="#11130D">Python <tspan fill="#626858">44%</tspan></text>
+<circle cx="44" cy="214" r="4" fill="#566D00"/><text x="54" y="218" class="m" font-size="12" fill="#11130D">Python <tspan fill="#626858">33%</tspan></text>
 <circle cx="165.8" cy="214" r="4" fill="#6F8B00"/><text x="175.8" y="218" class="m" font-size="12" fill="#11130D">Jupyter Notebook <tspan fill="#626858">33%</tspan></text>
-<circle cx="365.6" cy="214" r="4" fill="#91BD00"/><text x="375.6" y="218" class="m" font-size="12" fill="#11130D">HTML <tspan fill="#626858">11%</tspan></text>
+<circle cx="365.6" cy="214" r="4" fill="#91BD00"/><text x="375.6" y="218" class="m" font-size="12" fill="#11130D">HTML <tspan fill="#626858">22%</tspan></text>
 <circle cx="471.8" cy="214" r="4" fill="#A8D900"/><text x="481.8" y="218" class="m" font-size="12" fill="#11130D">JavaScript <tspan fill="#626858">11%</tspan></text>
 </svg>
